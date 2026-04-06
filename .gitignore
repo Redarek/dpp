@@ -1,0 +1,26 @@
+# Binaries
+/agent
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+*.test
+*.out
+coverage.out
+
+# Local runtime data
+*.db
+*.db-*
+*.log
+tmp-activations.log
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
